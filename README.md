@@ -6,7 +6,7 @@
 
 > Windows 10 / 11 · Python 3.9+ · 不需要显卡加速、不需要 OpenCV
 
-![主界面](docs/screenshot-main.png)
+
 
 ---
 
