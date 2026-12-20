@@ -1,0 +1,19 @@
+{
+  "volume": 65,
+  "loop": true,
+  "enabled": true,
+  "only_foreground": true,
+  "always_on_top": false,
+  "threshold": 0.72,
+  "stable_frames": 3,
+  "interval_ms": 260,
+  "switch_cooldown": 1.5,
+  "region": null,
+  "player_backend": "mci",
+  "hotkeys": {
+    "next": "ctrl+alt+pagedown",
+    "prev": "ctrl+alt+pageup",
+    "pause": "ctrl+alt+space",
+    "stop": "ctrl+alt+s"
+  }
+}
